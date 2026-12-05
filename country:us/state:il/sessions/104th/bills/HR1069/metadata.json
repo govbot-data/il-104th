@@ -94,6 +94,7 @@
     "division_id": "ocd-division/country:us/state:il"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-05T18:37:48Z"
+    "logs_latest_update": "2026-12-05T18:37:48Z",
+    "text_extraction_latest_update": "2026-12-05T18:53:22.750939Z"
   }
 }
