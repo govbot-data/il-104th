@@ -120,7 +120,19 @@
   ],
   "related_bills": [],
   "versions": [],
-  "documents": [],
+  "documents": [
+    {
+      "note": "AM1040071",
+      "links": [
+        {
+          "url": "https://ilga.gov/Legislation/BillStatus/FullText?LegDocId=202911&DocName=10400AM1040071&DocNum=1040071&DocTypeID=AM&LegID=163061&GAID=18&SessionID=114&SpecSess=&Session=",
+          "media_type": ""
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {

@@ -182,13 +182,33 @@
       }
     },
     {
-      "description": "Added as Co-Sponsor Sen. Paul Jacobs",
+      "description": "Added as Co-Sponsor Sen. Dr. Paul Jacobs",
       "date": "2026-09-02",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-09-03T11:25:27Z"
+      }
+    },
+    {
+      "description": "Added as Co-Sponsor Sen. Seth Lewis",
+      "date": "2026-10-19",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:47Z"
+      }
+    },
+    {
+      "description": "Added as Co-Sponsor Sen. Chris Balkema",
+      "date": "2026-10-27",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:47Z"
       }
     }
   ],
@@ -266,11 +286,27 @@
       "organization_id": null
     },
     {
-      "name": "Paul Jacobs",
+      "name": "Dr. Paul Jacobs",
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Paul Jacobs\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Dr. Paul Jacobs\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Seth Lewis",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Seth Lewis\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Chris Balkema",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Chris Balkema\"}",
       "organization_id": null
     }
   ],
@@ -308,7 +344,7 @@
     "division_id": "ocd-division/country:us/state:il"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-03T11:25:27Z",
+    "logs_latest_update": "2026-12-05T18:37:47Z",
     "text_extraction_latest_update": "2026-09-03T11:28:46.325588Z"
   }
 }

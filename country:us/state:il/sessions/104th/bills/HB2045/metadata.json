@@ -355,6 +355,16 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:56:11Z"
       }
+    },
+    {
+      "description": "Alternate Chief Sponsor Changed to Sen. Dr. Paul Jacobs",
+      "date": "2026-11-17",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:46Z"
+      }
     }
   ],
   "sponsorships": [
@@ -391,11 +401,11 @@
       "organization_id": null
     },
     {
-      "name": "John F. Curran",
+      "name": "Dr. Paul Jacobs",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"upper\", \"name\": \"John F. Curran\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Dr. Paul Jacobs\"}",
       "organization_id": null
     }
   ],
@@ -463,7 +473,7 @@
     "division_id": "ocd-division/country:us/state:il"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:56:11Z",
+    "logs_latest_update": "2026-12-05T18:37:46Z",
     "text_extraction_latest_update": "2026-07-22T08:23:03.184959Z"
   }
 }

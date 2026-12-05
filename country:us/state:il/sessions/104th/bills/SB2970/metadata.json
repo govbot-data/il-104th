@@ -210,7 +210,7 @@
       }
     },
     {
-      "description": "Added as Co-Sponsor Sen. Adriane Johnson",
+      "description": "Added as Co-Sponsor Sen. Adriane L. Johnson",
       "date": "2026-03-26",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -257,6 +257,16 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-21T18:56:25Z"
+      }
+    },
+    {
+      "description": "Added as Co-Sponsor Sen. Neil Anderson",
+      "date": "2026-11-20",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:42Z"
       }
     }
   ],
@@ -382,11 +392,11 @@
       "organization_id": null
     },
     {
-      "name": "Adriane Johnson",
+      "name": "Adriane L. Johnson",
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Adriane Johnson\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Adriane L. Johnson\"}",
       "organization_id": null
     },
     {
@@ -419,6 +429,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"chamber\": \"upper\", \"name\": \"Mary Edly-Allen\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Neil Anderson",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Neil Anderson\"}",
       "organization_id": null
     }
   ],
@@ -456,7 +474,7 @@
     "division_id": "ocd-division/country:us/state:il"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:56:25Z",
+    "logs_latest_update": "2026-12-05T18:37:42Z",
     "text_extraction_latest_update": "2026-07-22T12:22:38.411316Z"
   }
 }

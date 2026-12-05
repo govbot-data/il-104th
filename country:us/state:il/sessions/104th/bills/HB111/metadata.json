@@ -650,6 +650,26 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:56:20Z"
       }
+    },
+    {
+      "description": "Placed on Calendar Item Veto November 17, 2026",
+      "date": "2026-11-17",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:41Z"
+      }
+    },
+    {
+      "description": "Item/Reduction Veto Stands 104-0464",
+      "date": "2026-12-02",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:41Z"
+      }
     }
   ],
   "sponsorships": [
@@ -850,7 +870,7 @@
     "division_id": "ocd-division/country:us/state:il"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:56:20Z",
+    "logs_latest_update": "2026-12-05T18:37:41Z",
     "text_extraction_latest_update": "2026-07-21T21:55:21.074528Z"
   }
 }

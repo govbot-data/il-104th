@@ -16,7 +16,7 @@
   ],
   "actions": [
     {
-      "description": "Filed with the Clerk by Rep. Dan Ugaste",
+      "description": "Filed with the Clerk by Rep. Daniel J. Ugaste",
       "date": "2025-02-03",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -72,7 +72,7 @@
       }
     },
     {
-      "description": "House Committee Amendment No. 1 Filed with Clerk by Rep. Dan Ugaste",
+      "description": "House Committee Amendment No. 1 Filed with Clerk by Rep. Daniel J. Ugaste",
       "date": "2025-03-06",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -406,11 +406,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Dan Ugaste",
+      "name": "Daniel J. Ugaste",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Dan Ugaste\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Daniel J. Ugaste\"}",
       "organization_id": null
     },
     {

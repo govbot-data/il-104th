@@ -431,15 +431,460 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:56:30Z"
       }
+    },
+    {
+      "description": "Approved for Consideration Assignments",
+      "date": "2026-11-17",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:42Z"
+      }
+    },
+    {
+      "description": "Placed on Calendar Order of 3rd Reading November 18, 2026",
+      "date": "2026-11-17",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:42Z"
+      }
+    },
+    {
+      "description": "Senate Floor Amendment No. 3 Filed with Secretary by Sen. Don Harmon",
+      "date": "2026-11-17",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:42Z"
+      }
+    },
+    {
+      "description": "Senate Floor Amendment No. 3 Referred to Assignments",
+      "date": "2026-11-17",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:42Z"
+      }
+    },
+    {
+      "description": "Senate Floor Amendment No. 3 Assignments Refers to Executive",
+      "date": "2026-11-18",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:42Z"
+      }
+    },
+    {
+      "description": "Senate Floor Amendment No. 3 Recommend Do Adopt Executive;  013-000-000",
+      "date": "2026-11-18",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:42Z"
+      }
+    },
+    {
+      "description": "Senate Floor Amendment No. 4 Filed with Secretary by Sen. Don Harmon",
+      "date": "2026-12-02",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:42Z"
+      }
+    },
+    {
+      "description": "Senate Floor Amendment No. 4 Referred to Assignments",
+      "date": "2026-12-02",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:42Z"
+      }
+    },
+    {
+      "description": "Senate Floor Amendment No. 4 Assignments Refers to Executive",
+      "date": "2026-12-02",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:42Z"
+      }
+    },
+    {
+      "description": "Senate Floor Amendment No. 4 Recommend Do Adopt Executive;  012-000-000",
+      "date": "2026-12-02",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:42Z"
+      }
+    },
+    {
+      "description": "Senate Floor Amendment No. 5 Filed with Secretary by Sen. Don Harmon",
+      "date": "2026-12-02",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:42Z"
+      }
+    },
+    {
+      "description": "Senate Floor Amendment No. 5 Referred to Assignments",
+      "date": "2026-12-02",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:42Z"
+      }
+    },
+    {
+      "description": "Senate Floor Amendment No. 5 Be Approved for Consideration Assignments",
+      "date": "2026-12-02",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:42Z"
+      }
+    },
+    {
+      "description": "Recalled to Second Reading",
+      "date": "2026-12-02",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:42Z"
+      }
+    },
+    {
+      "description": "Senate Floor Amendment No. 3 Adopted; Harmon",
+      "date": "2026-12-02",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:42Z"
+      }
+    },
+    {
+      "description": "Senate Floor Amendment No. 4 Adopted; Harmon",
+      "date": "2026-12-02",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:42Z"
+      }
+    },
+    {
+      "description": "Senate Floor Amendment No. 5 Adopted; Harmon",
+      "date": "2026-12-02",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:42Z"
+      }
+    },
+    {
+      "description": "Placed on Calendar Order of 3rd Reading",
+      "date": "2026-12-02",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:42Z"
+      }
+    },
+    {
+      "description": "Third Reading - Passed; 044-011-000",
+      "date": "2026-12-02",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage",
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:42Z"
+      }
+    },
+    {
+      "description": "Arrived in House",
+      "date": "2026-12-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:42Z"
+      }
+    },
+    {
+      "description": "Placed on Calendar Order of Concurrence Senate Amendment(s) 3, 4, 5",
+      "date": "2026-12-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:42Z"
+      }
+    },
+    {
+      "description": "Chief Sponsor Changed to Rep. Robert \"Bob\" Rita",
+      "date": "2026-12-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:42Z"
+      }
+    },
+    {
+      "description": "Senate Floor Amendment No. 3 Motion Filed Concur Rep. Robert \"Bob\" Rita",
+      "date": "2026-12-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:42Z"
+      }
+    },
+    {
+      "description": "Senate Floor Amendment No. 4 Motion Filed Concur Rep. Robert \"Bob\" Rita",
+      "date": "2026-12-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:42Z"
+      }
+    },
+    {
+      "description": "Senate Floor Amendment No. 5 Motion Filed Concur Rep. Robert \"Bob\" Rita",
+      "date": "2026-12-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:42Z"
+      }
+    },
+    {
+      "description": "Senate Floor Amendment No. 3 Motion to Concur Referred to Rules Committee",
+      "date": "2026-12-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:42Z"
+      }
+    },
+    {
+      "description": "Senate Floor Amendment No. 4 Motion to Concur Referred to Rules Committee",
+      "date": "2026-12-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:42Z"
+      }
+    },
+    {
+      "description": "Senate Floor Amendment No. 5 Motion to Concur Referred to Rules Committee",
+      "date": "2026-12-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:42Z"
+      }
+    },
+    {
+      "description": "Senate Floor Amendment No. 3 Motion to Concur Rules Referred to Executive Committee",
+      "date": "2026-12-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:42Z"
+      }
+    },
+    {
+      "description": "Senate Floor Amendment No. 4 Motion to Concur Rules Referred to Executive Committee",
+      "date": "2026-12-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:42Z"
+      }
+    },
+    {
+      "description": "Senate Floor Amendment No. 5 Motion to Concur Rules Referred to Executive Committee",
+      "date": "2026-12-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:42Z"
+      }
+    },
+    {
+      "description": "Added Chief Co-Sponsor Rep. Kimberly Du Buclet",
+      "date": "2026-12-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:42Z"
+      }
+    },
+    {
+      "description": "Senate Floor Amendment No. 3 Motion to Concur Recommends Be Adopted Executive Committee;  008-004-000",
+      "date": "2026-12-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:42Z"
+      }
+    },
+    {
+      "description": "Senate Floor Amendment No. 4 Motion to Concur Recommends Be Adopted Executive Committee;  008-004-000",
+      "date": "2026-12-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:42Z"
+      }
+    },
+    {
+      "description": "Senate Floor Amendment No. 5 Motion to Concur Recommends Be Adopted Executive Committee;  008-004-000",
+      "date": "2026-12-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:42Z"
+      }
+    },
+    {
+      "description": "Senate Floor Amendment No. 3 House Concurs 095-000-000",
+      "date": "2026-12-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:42Z"
+      }
+    },
+    {
+      "description": "Senate Floor Amendment No. 4 House Concurs 095-000-000",
+      "date": "2026-12-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:42Z"
+      }
+    },
+    {
+      "description": "Senate Floor Amendment No. 5 House Concurs 095-000-000",
+      "date": "2026-12-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:42Z"
+      }
+    },
+    {
+      "description": "Added Co-Sponsor Rep. Camille Y. Lilly",
+      "date": "2026-12-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:42Z"
+      }
+    },
+    {
+      "description": "3/5 Vote Required",
+      "date": "2026-12-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:42Z"
+      }
+    },
+    {
+      "description": "Passed Both Houses",
+      "date": "2026-12-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:42Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Michael Crawford",
+      "name": "Robert \"Bob\" Rita",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Michael Crawford\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Robert \\\"Bob\\\" Rita\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Kimberly Du Buclet",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Kimberly Du Buclet\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Camille Y. Lilly",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Camille Y. Lilly\"}",
       "organization_id": null
     },
     {
@@ -527,6 +972,51 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Senate Amendment 003",
+      "links": [
+        {
+          "url": "https://ilga.gov/documents/legislation/104/HB/PDF/10400HB3815sam003.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://ilga.gov/Legislation/BillStatus/FullText?LegDocId=211926&DocName=10400HB3815sam003&DocNum=3815&DocTypeID=HB&LegID=162692&GAID=18&SessionID=114&SpecSess=&Session=&Print=1",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Senate Amendment 004",
+      "links": [
+        {
+          "url": "https://ilga.gov/documents/legislation/104/HB/PDF/10400HB3815sam004.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://ilga.gov/Legislation/BillStatus/FullText?LegDocId=212049&DocName=10400HB3815sam004&DocNum=3815&DocTypeID=HB&LegID=162692&GAID=18&SessionID=114&SpecSess=&Session=&Print=1",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Senate Amendment 005",
+      "links": [
+        {
+          "url": "https://ilga.gov/documents/legislation/104/HB/PDF/10400HB3815sam005.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://ilga.gov/Legislation/BillStatus/FullText?LegDocId=212055&DocName=10400HB3815sam005&DocNum=3815&DocTypeID=HB&LegID=162692&GAID=18&SessionID=114&SpecSess=&Session=&Print=1",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -545,7 +1035,7 @@
     "division_id": "ocd-division/country:us/state:il"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:56:30Z",
+    "logs_latest_update": "2026-12-05T18:37:42Z",
     "text_extraction_latest_update": "2026-07-21T22:20:43.754114Z"
   }
 }

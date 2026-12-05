@@ -287,7 +287,7 @@
       }
     },
     {
-      "description": "Chief Senate Sponsor Sen. Adriane Johnson",
+      "description": "Chief Senate Sponsor Sen. Adriane L. Johnson",
       "date": "2025-04-14",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -401,7 +401,7 @@
       }
     },
     {
-      "description": "Senate Committee Amendment No. 1 Filed with Secretary by Sen. Adriane Johnson",
+      "description": "Senate Committee Amendment No. 1 Filed with Secretary by Sen. Adriane L. Johnson",
       "date": "2025-05-21",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -463,7 +463,7 @@
       }
     },
     {
-      "description": "Senate Committee Amendment No. 2 Filed with Secretary by Sen. Adriane Johnson",
+      "description": "Senate Committee Amendment No. 2 Filed with Secretary by Sen. Adriane L. Johnson",
       "date": "2025-05-26",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -663,11 +663,11 @@
       "organization_id": null
     },
     {
-      "name": "Adriane Johnson",
+      "name": "Adriane L. Johnson",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Adriane Johnson\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Adriane L. Johnson\"}",
       "organization_id": null
     },
     {

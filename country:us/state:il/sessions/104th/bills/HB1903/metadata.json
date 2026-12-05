@@ -60,7 +60,7 @@
       }
     },
     {
-      "description": "Added Co-Sponsor Rep. Dan Ugaste",
+      "description": "Added Co-Sponsor Rep. Daniel J. Ugaste",
       "date": "2025-03-25",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -128,11 +128,11 @@
       "organization_id": null
     },
     {
-      "name": "Dan Ugaste",
+      "name": "Daniel J. Ugaste",
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Dan Ugaste\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Daniel J. Ugaste\"}",
       "organization_id": null
     },
     {

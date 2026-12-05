@@ -902,7 +902,7 @@
       }
     },
     {
-      "description": "Effective Date July 1, 2027",
+      "description": "Effective Date January 1, 2027",
       "date": "2026-06-25",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],

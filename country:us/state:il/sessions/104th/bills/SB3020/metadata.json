@@ -16,7 +16,7 @@
   ],
   "actions": [
     {
-      "description": "Filed with Secretary by Sen. Adriane Johnson",
+      "description": "Filed with Secretary by Sen. Adriane L. Johnson",
       "date": "2026-01-29",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -62,7 +62,7 @@
       }
     },
     {
-      "description": "Senate Committee Amendment No. 1 Filed with Secretary by Sen. Adriane Johnson",
+      "description": "Senate Committee Amendment No. 1 Filed with Secretary by Sen. Adriane L. Johnson",
       "date": "2026-03-05",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -128,7 +128,7 @@
       }
     },
     {
-      "description": "Senate Floor Amendment No. 2 Filed with Secretary by Sen. Adriane Johnson",
+      "description": "Senate Floor Amendment No. 2 Filed with Secretary by Sen. Adriane L. Johnson",
       "date": "2026-03-12",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -916,7 +916,7 @@
       }
     },
     {
-      "description": "House Committee Amendment No. 1 Motion to Concur Filed with Secretary Sen. Adriane Johnson",
+      "description": "House Committee Amendment No. 1 Motion to Concur Filed with Secretary Sen. Adriane L. Johnson",
       "date": "2026-05-28",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -938,7 +938,7 @@
       }
     },
     {
-      "description": "House Floor Amendment No. 3 Motion to Concur Filed with Secretary Sen. Adriane Johnson",
+      "description": "House Floor Amendment No. 3 Motion to Concur Filed with Secretary Sen. Adriane L. Johnson",
       "date": "2026-05-28",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -1088,11 +1088,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Adriane Johnson",
+      "name": "Adriane L. Johnson",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Adriane Johnson\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Adriane L. Johnson\"}",
       "organization_id": null
     },
     {

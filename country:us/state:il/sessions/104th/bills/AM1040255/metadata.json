@@ -56,6 +56,26 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:56:29Z"
       }
+    },
+    {
+      "description": "Do Consent Passed 056-000-000",
+      "date": "2026-12-03",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:44Z"
+      }
+    },
+    {
+      "description": "Appointment Confirmed",
+      "date": "2026-12-03",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:44Z"
+      }
     }
   ],
   "sponsorships": [
@@ -70,7 +90,19 @@
   ],
   "related_bills": [],
   "versions": [],
-  "documents": [],
+  "documents": [
+    {
+      "note": "AM1040255",
+      "links": [
+        {
+          "url": "https://ilga.gov/Legislation/BillStatus/FullText?LegDocId=205613&DocName=10400AM1040255&DocNum=1040255&DocTypeID=AM&LegID=164321&GAID=18&SessionID=114&SpecSess=&Session=",
+          "media_type": ""
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {
@@ -86,7 +118,7 @@
     "division_id": "ocd-division/country:us/state:il"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:56:29Z",
+    "logs_latest_update": "2026-12-05T18:37:44Z",
     "text_extraction_latest_update": "2026-09-29T17:54:38.739356Z"
   }
 }

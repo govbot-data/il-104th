@@ -220,7 +220,7 @@
       }
     },
     {
-      "description": "Added as Co-Sponsor Sen. Adriane Johnson",
+      "description": "Added as Co-Sponsor Sen. Adriane L. Johnson",
       "date": "2026-03-04",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -547,6 +547,46 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:56:11Z"
       }
+    },
+    {
+      "description": "Added as Co-Sponsor Sen. Mike Simmons",
+      "date": "2026-11-17",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:42Z"
+      }
+    },
+    {
+      "description": "Added as Co-Sponsor Sen. Robert Peters",
+      "date": "2026-11-18",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:42Z"
+      }
+    },
+    {
+      "description": "Alternate Chief Sponsor Changed to Rep. Norma Hernandez",
+      "date": "2026-11-19",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:42Z"
+      }
+    },
+    {
+      "description": "Added Alternate Co-Sponsor Rep. Abdelnasser Rashid",
+      "date": "2026-12-02",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:42Z"
+      }
     }
   ],
   "sponsorships": [
@@ -615,11 +655,11 @@
       "organization_id": null
     },
     {
-      "name": "Adriane Johnson",
+      "name": "Adriane L. Johnson",
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Adriane Johnson\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Adriane L. Johnson\"}",
       "organization_id": null
     },
     {
@@ -703,11 +743,27 @@
       "organization_id": null
     },
     {
-      "name": "Nabeela Syed",
+      "name": "Mike Simmons",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Mike Simmons\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Robert Peters",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Robert Peters\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Norma Hernandez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Nabeela Syed\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Norma Hernandez\"}",
       "organization_id": null
     },
     {
@@ -805,6 +861,14 @@
       "primary": false,
       "person_id": "~{\"chamber\": \"lower\", \"name\": \"Justin Cochran\"}",
       "organization_id": null
+    },
+    {
+      "name": "Abdelnasser Rashid",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Abdelnasser Rashid\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],
@@ -871,7 +935,7 @@
     "division_id": "ocd-division/country:us/state:il"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:56:11Z",
+    "logs_latest_update": "2026-12-05T18:37:42Z",
     "text_extraction_latest_update": "2026-07-22T10:35:42.612876Z"
   }
 }

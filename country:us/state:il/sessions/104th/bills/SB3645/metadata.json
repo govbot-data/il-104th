@@ -392,6 +392,16 @@
       }
     },
     {
+      "description": "3/5 Vote Required",
+      "date": "2026-06-01",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:41Z"
+      }
+    },
+    {
       "description": "Senate Concurs",
       "date": "2026-06-01",
       "organization_id": "~{\"classification\": \"upper\"}",
@@ -575,7 +585,7 @@
     "division_id": "ocd-division/country:us/state:il"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:56:21Z",
+    "logs_latest_update": "2026-12-05T18:37:41Z",
     "text_extraction_latest_update": "2026-07-21T21:53:44.734189Z"
   }
 }

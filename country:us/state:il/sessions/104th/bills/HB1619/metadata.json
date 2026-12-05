@@ -144,15 +144,25 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:56:25Z"
       }
+    },
+    {
+      "description": "Chief Sponsor Changed to Rep. Dave Vella",
+      "date": "2026-10-06",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:40Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Jaime M. Andrade, Jr.",
+      "name": "Dave Vella",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jaime M. Andrade, Jr.\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Dave Vella\"}",
       "organization_id": null
     },
     {
@@ -213,7 +223,7 @@
     "division_id": "ocd-division/country:us/state:il"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:56:25Z",
+    "logs_latest_update": "2026-12-05T18:37:40Z",
     "text_extraction_latest_update": "2026-07-21T22:35:08.284072Z"
   }
 }

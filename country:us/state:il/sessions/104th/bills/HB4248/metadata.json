@@ -1048,6 +1048,26 @@
       "_processing": {
         "log_file_created": "2026-08-27T18:09:26Z"
       }
+    },
+    {
+      "description": "Added Co-Sponsor Rep. Will Guzzardi",
+      "date": "2026-11-30",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:47Z"
+      }
+    },
+    {
+      "description": "Added Co-Sponsor Rep. Eva-Dina Delgado",
+      "date": "2026-11-30",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:47Z"
+      }
     }
   ],
   "sponsorships": [
@@ -1356,6 +1376,22 @@
       "organization_id": null
     },
     {
+      "name": "Will Guzzardi",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Will Guzzardi\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Eva-Dina Delgado",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Eva-Dina Delgado\"}",
+      "organization_id": null
+    },
+    {
       "name": "Robert Peters",
       "classification": "primary",
       "entity_type": "person",
@@ -1521,7 +1557,7 @@
     "division_id": "ocd-division/country:us/state:il"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-27T18:09:26Z",
+    "logs_latest_update": "2026-12-05T18:37:47Z",
     "text_extraction_latest_update": "2026-08-27T18:12:34.072036Z"
   }
 }

@@ -567,7 +567,7 @@
       }
     },
     {
-      "description": "Added as Alternate Co-Sponsor Sen. Adriane Johnson",
+      "description": "Added as Alternate Co-Sponsor Sen. Adriane L. Johnson",
       "date": "2025-04-24",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -587,7 +587,7 @@
       }
     },
     {
-      "description": "Sponsor Removed Sen. Adriane Johnson",
+      "description": "Sponsor Removed Sen. Adriane L. Johnson",
       "date": "2025-04-24",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -759,7 +759,7 @@
       }
     },
     {
-      "description": "Alternate Chief Sponsor Changed to Sen. Adriane Johnson",
+      "description": "Alternate Chief Sponsor Changed to Sen. Adriane L. Johnson",
       "date": "2026-03-23",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -1031,11 +1031,11 @@
       "organization_id": null
     },
     {
-      "name": "Adriane Johnson",
+      "name": "Adriane L. Johnson",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Adriane Johnson\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Adriane L. Johnson\"}",
       "organization_id": null
     },
     {

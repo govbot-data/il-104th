@@ -1003,7 +1003,7 @@
       }
     },
     {
-      "description": "Added as Alternate Co-Sponsor Sen. Adriane Johnson",
+      "description": "Added as Alternate Co-Sponsor Sen. Adriane L. Johnson",
       "date": "2025-05-29",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -1868,11 +1868,11 @@
       "organization_id": null
     },
     {
-      "name": "Adriane Johnson",
+      "name": "Adriane L. Johnson",
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Adriane Johnson\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Adriane L. Johnson\"}",
       "organization_id": null
     },
     {
@@ -2047,6 +2047,17 @@
     }
   ],
   "documents": [
+    {
+      "note": "Amendatory Veto Motion 001",
+      "links": [
+        {
+          "url": "https://ilga.gov/Legislation/BillStatus/FullText?LegDocId=205546&DocName=10400HB2568avm001&DocNum=2568&DocTypeID=HB&LegID=160438&GAID=18&SessionID=114&SpecSess=&Session=",
+          "media_type": ""
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Public Act",
       "links": [

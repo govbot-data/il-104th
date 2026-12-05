@@ -200,7 +200,7 @@
       }
     },
     {
-      "description": "Added as Chief Co-Sponsor Sen. Adriane Johnson",
+      "description": "Added as Chief Co-Sponsor Sen. Adriane L. Johnson",
       "date": "2025-04-01",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -358,6 +358,16 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:56:26Z"
       }
+    },
+    {
+      "description": "Added as Co-Sponsor Sen. Christopher Belt",
+      "date": "2026-11-18",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:39Z"
+      }
     }
   ],
   "sponsorships": [
@@ -378,11 +388,11 @@
       "organization_id": null
     },
     {
-      "name": "Adriane Johnson",
+      "name": "Adriane L. Johnson",
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Adriane Johnson\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Adriane L. Johnson\"}",
       "organization_id": null
     },
     {
@@ -592,6 +602,14 @@
       "primary": false,
       "person_id": "~{\"chamber\": \"upper\", \"name\": \"Linda Holmes\"}",
       "organization_id": null
+    },
+    {
+      "name": "Christopher Belt",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Christopher Belt\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],
@@ -628,7 +646,7 @@
     "division_id": "ocd-division/country:us/state:il"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:56:26Z",
+    "logs_latest_update": "2026-12-05T18:37:39Z",
     "text_extraction_latest_update": "2026-07-22T01:51:43.737524Z"
   }
 }

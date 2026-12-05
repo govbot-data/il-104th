@@ -26,6 +26,28 @@
       "_processing": {
         "log_file_created": "2026-09-11T11:27:41Z"
       }
+    },
+    {
+      "description": "First Reading",
+      "date": "2026-11-17",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:46Z"
+      }
+    },
+    {
+      "description": "Referred to Rules Committee",
+      "date": "2026-11-17",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:46Z"
+      }
     }
   ],
   "sponsorships": [
@@ -72,7 +94,7 @@
     "division_id": "ocd-division/country:us/state:il"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-11T11:27:41Z",
+    "logs_latest_update": "2026-12-05T18:37:46Z",
     "text_extraction_latest_update": "2026-09-11T11:30:46.580679Z"
   }
 }

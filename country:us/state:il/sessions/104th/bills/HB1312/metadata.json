@@ -72,7 +72,7 @@
       }
     },
     {
-      "description": "Added Chief Co-Sponsor Rep. Dan Ugaste",
+      "description": "Added Chief Co-Sponsor Rep. Daniel J. Ugaste",
       "date": "2025-02-26",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -112,7 +112,7 @@
       }
     },
     {
-      "description": "Remove Chief Co-Sponsor Rep. Dan Ugaste",
+      "description": "Remove Chief Co-Sponsor Rep. Daniel J. Ugaste",
       "date": "2025-02-26",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -792,7 +792,7 @@
       }
     },
     {
-      "description": "Added as Alternate Co-Sponsor Sen. Adriane Johnson",
+      "description": "Added as Alternate Co-Sponsor Sen. Adriane L. Johnson",
       "date": "2025-10-30",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -2576,11 +2576,11 @@
       "organization_id": null
     },
     {
-      "name": "Adriane Johnson",
+      "name": "Adriane L. Johnson",
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Adriane Johnson\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Adriane L. Johnson\"}",
       "organization_id": null
     },
     {

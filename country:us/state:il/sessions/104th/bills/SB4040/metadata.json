@@ -252,12 +252,10 @@
       }
     },
     {
-      "description": "Senate Floor Amendment No. 1 Adopted; Castro",
+      "description": "Senate Floor Amendment No. 1 Withdrawn by Sen. Cristina Castro",
       "date": "2026-05-28",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "amendment-passage"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-21T18:56:24Z"

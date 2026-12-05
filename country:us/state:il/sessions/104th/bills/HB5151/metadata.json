@@ -366,6 +366,26 @@
       "_processing": {
         "log_file_created": "2026-09-05T11:30:53Z"
       }
+    },
+    {
+      "description": "Added Co-Sponsor Rep. Maura Hirschauer",
+      "date": "2026-10-02",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:39Z"
+      }
+    },
+    {
+      "description": "Added Co-Sponsor Rep. Janet Yang Rohr",
+      "date": "2026-10-15",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:39Z"
+      }
     }
   ],
   "sponsorships": [
@@ -552,6 +572,22 @@
       "primary": false,
       "person_id": "~{\"chamber\": \"lower\", \"name\": \"Margaret Croke\"}",
       "organization_id": null
+    },
+    {
+      "name": "Maura Hirschauer",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Maura Hirschauer\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Janet Yang Rohr",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Janet Yang Rohr\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],
@@ -588,7 +624,7 @@
     "division_id": "ocd-division/country:us/state:il"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-05T11:30:53Z",
+    "logs_latest_update": "2026-12-05T18:37:39Z",
     "text_extraction_latest_update": "2026-09-05T11:33:30.587529Z"
   }
 }

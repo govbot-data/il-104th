@@ -453,6 +453,16 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:56:35Z"
       }
+    },
+    {
+      "description": "Added as Alternate Co-Sponsor Sen. Mike Porfirio",
+      "date": "2026-11-18",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:45Z"
+      }
     }
   ],
   "sponsorships": [
@@ -518,6 +528,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"chamber\": \"upper\", \"name\": \"Laura Ellman\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Mike Porfirio",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Mike Porfirio\"}",
       "organization_id": null
     }
   ],
@@ -615,7 +633,7 @@
     "division_id": "ocd-division/country:us/state:il"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:56:35Z",
+    "logs_latest_update": "2026-12-05T18:37:45Z",
     "text_extraction_latest_update": "2026-07-21T21:15:05.815433Z"
   }
 }

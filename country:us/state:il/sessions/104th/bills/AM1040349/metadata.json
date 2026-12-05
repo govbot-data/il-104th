@@ -36,6 +36,16 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:56:30Z"
       }
+    },
+    {
+      "description": "Withdrawn Pursuant Rule 10-2 (f)",
+      "date": "2026-09-25",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:43Z"
+      }
     }
   ],
   "sponsorships": [
@@ -50,7 +60,19 @@
   ],
   "related_bills": [],
   "versions": [],
-  "documents": [],
+  "documents": [
+    {
+      "note": "AM1040349",
+      "links": [
+        {
+          "url": "https://ilga.gov/Legislation/BillStatus/FullText?LegDocId=206356&DocName=10400AM1040349&DocNum=1040349&DocTypeID=AM&LegID=165008&GAID=18&SessionID=114&SpecSess=&Session=",
+          "media_type": ""
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {
@@ -66,7 +88,7 @@
     "division_id": "ocd-division/country:us/state:il"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:56:30Z",
+    "logs_latest_update": "2026-12-05T18:37:43Z",
     "text_extraction_latest_update": "2026-09-29T17:54:39.174327Z"
   }
 }

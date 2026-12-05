@@ -164,6 +164,26 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:56:14Z"
       }
+    },
+    {
+      "description": "Approved for Consideration Assignments",
+      "date": "2026-12-01",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:40Z"
+      }
+    },
+    {
+      "description": "Placed on Calendar Order of 3rd Reading December 2, 2026",
+      "date": "2026-12-01",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:40Z"
+      }
     }
   ],
   "sponsorships": [
@@ -210,7 +230,7 @@
     "division_id": "ocd-division/country:us/state:il"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:56:14Z",
+    "logs_latest_update": "2026-12-05T18:37:40Z",
     "text_extraction_latest_update": "2026-07-22T11:31:06.716870Z"
   }
 }

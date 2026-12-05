@@ -351,6 +351,16 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:56:18Z"
       }
+    },
+    {
+      "description": "Added as Co-Sponsor Sen. Sally J. Turner",
+      "date": "2026-10-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:44Z"
+      }
     }
   ],
   "sponsorships": [
@@ -392,6 +402,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"chamber\": \"upper\", \"name\": \"Mary Edly-Allen\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Sally J. Turner",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Sally J. Turner\"}",
       "organization_id": null
     },
     {
@@ -475,7 +493,7 @@
     "division_id": "ocd-division/country:us/state:il"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:56:18Z",
+    "logs_latest_update": "2026-12-05T18:37:44Z",
     "text_extraction_latest_update": "2026-07-21T23:27:32.998771Z"
   }
 }

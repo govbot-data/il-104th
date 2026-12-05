@@ -16,7 +16,7 @@
   ],
   "actions": [
     {
-      "description": "Prefiled with Clerk by Rep. Dan Ugaste",
+      "description": "Prefiled with Clerk by Rep. Daniel J. Ugaste",
       "date": "2024-12-02",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -222,15 +222,25 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:56:24Z"
       }
+    },
+    {
+      "description": "Added Co-Sponsor Rep. Nicole La Ha",
+      "date": "2026-10-08",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:42Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Dan Ugaste",
+      "name": "Daniel J. Ugaste",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Dan Ugaste\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Daniel J. Ugaste\"}",
       "organization_id": null
     },
     {
@@ -320,6 +330,14 @@
       "primary": false,
       "person_id": "~{\"chamber\": \"lower\", \"name\": \"Travis Weaver\"}",
       "organization_id": null
+    },
+    {
+      "name": "Nicole La Ha",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Nicole La Ha\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],
@@ -356,7 +374,7 @@
     "division_id": "ocd-division/country:us/state:il"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:56:24Z",
+    "logs_latest_update": "2026-12-05T18:37:42Z",
     "text_extraction_latest_update": "2026-07-22T12:13:37.625725Z"
   }
 }

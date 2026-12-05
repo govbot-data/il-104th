@@ -433,7 +433,7 @@
       }
     },
     {
-      "description": "Alternate Chief Sponsor Changed to Sen. Adriane Johnson",
+      "description": "Alternate Chief Sponsor Changed to Sen. Adriane L. Johnson",
       "date": "2026-04-22",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -589,7 +589,7 @@
       }
     },
     {
-      "description": "Senate Floor Amendment No. 1 Filed with Secretary by Sen. Adriane Johnson",
+      "description": "Senate Floor Amendment No. 1 Filed with Secretary by Sen. Adriane L. Johnson",
       "date": "2026-05-19",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -804,7 +804,7 @@
       }
     },
     {
-      "description": "Effective Date August 7, 2026;  Equitable Access to Education,Employment and Training for Incarcerated Individuals with Disabilities Act will appear at 730 ILCS 230/.",
+      "description": "Effective Date August 7, 2026",
       "date": "2026-08-07",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -948,11 +948,11 @@
       "organization_id": null
     },
     {
-      "name": "Adriane Johnson",
+      "name": "Adriane L. Johnson",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Adriane Johnson\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Adriane L. Johnson\"}",
       "organization_id": null
     },
     {

@@ -80,6 +80,16 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:56:18Z"
       }
+    },
+    {
+      "description": "Added Co-Sponsor Rep. Tony M. McCombie",
+      "date": "2026-09-28",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:45Z"
+      }
     }
   ],
   "sponsorships": [
@@ -89,6 +99,14 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"chamber\": \"lower\", \"name\": \"William E Hauter\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Tony M. McCombie",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Tony M. McCombie\"}",
       "organization_id": null
     }
   ],
@@ -126,7 +144,7 @@
     "division_id": "ocd-division/country:us/state:il"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:56:18Z",
+    "logs_latest_update": "2026-12-05T18:37:45Z",
     "text_extraction_latest_update": "2026-07-22T09:49:31.871281Z"
   }
 }

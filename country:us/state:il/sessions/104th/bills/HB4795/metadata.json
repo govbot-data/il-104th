@@ -530,7 +530,7 @@
       }
     },
     {
-      "description": "Senate Floor Amendment No. 1 Rule 19(b) / Motion Referred to Rules Committee",
+      "description": "Rule 19(b) / Re-referred to Rules Committee",
       "date": "2026-07-01",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -669,7 +669,7 @@
     "division_id": "ocd-division/country:us/state:il"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-27T18:09:26Z",
+    "logs_latest_update": "2026-12-05T18:37:44Z",
     "text_extraction_latest_update": "2026-08-27T18:12:37.686118Z"
   }
 }

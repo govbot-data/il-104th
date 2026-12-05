@@ -160,6 +160,16 @@
       "_processing": {
         "log_file_created": "2026-09-22T11:50:46Z"
       }
+    },
+    {
+      "description": "Added as Co-Sponsor Sen. Chris Balkema",
+      "date": "2026-09-28",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:48Z"
+      }
     }
   ],
   "sponsorships": [
@@ -218,6 +228,14 @@
       "primary": false,
       "person_id": "~{\"chamber\": \"upper\", \"name\": \"Seth Lewis\"}",
       "organization_id": null
+    },
+    {
+      "name": "Chris Balkema",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Chris Balkema\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],
@@ -254,7 +272,7 @@
     "division_id": "ocd-division/country:us/state:il"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-22T11:50:46Z",
+    "logs_latest_update": "2026-12-05T18:37:48Z",
     "text_extraction_latest_update": "2026-09-22T11:53:30.850072Z"
   }
 }

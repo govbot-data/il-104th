@@ -719,6 +719,16 @@
       }
     },
     {
+      "description": "3/5 Vote Required",
+      "date": "2026-06-01",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T18:37:47Z"
+      }
+    },
+    {
       "description": "Third Reading - Passed; 039-017-000",
       "date": "2026-06-01",
       "organization_id": "~{\"classification\": \"upper\"}",
@@ -1225,7 +1235,7 @@
     "division_id": "ocd-division/country:us/state:il"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-12T08:17:18Z",
+    "logs_latest_update": "2026-12-05T18:37:47Z",
     "text_extraction_latest_update": "2026-08-12T08:20:05.263927Z"
   }
 }

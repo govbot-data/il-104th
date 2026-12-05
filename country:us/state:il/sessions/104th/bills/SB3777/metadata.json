@@ -16,7 +16,7 @@
   ],
   "actions": [
     {
-      "description": "Filed with Secretary by Sen. Adriane Johnson",
+      "description": "Filed with Secretary by Sen. Adriane L. Johnson",
       "date": "2026-02-05",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -707,16 +707,6 @@
       }
     },
     {
-      "description": "3/5 Vote Required",
-      "date": "2026-06-01",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-21T18:56:12Z"
-      }
-    },
-    {
       "description": "Third Reading - Short Debate - Passed 072-038-000",
       "date": "2026-06-01",
       "organization_id": "~{\"classification\": \"lower\"}",
@@ -750,7 +740,7 @@
       }
     },
     {
-      "description": "House Floor Amendment No. 1 Motion to Concur Filed with Secretary Sen. Adriane Johnson",
+      "description": "House Floor Amendment No. 1 Motion to Concur Filed with Secretary Sen. Adriane L. Johnson",
       "date": "2026-06-01",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -836,7 +826,7 @@
       }
     },
     {
-      "description": "Effective Date January 1, 2027",
+      "description": "Effective Date June 1, 2027",
       "date": "2026-07-31",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -860,11 +850,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Adriane Johnson",
+      "name": "Adriane L. Johnson",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Adriane Johnson\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Adriane L. Johnson\"}",
       "organization_id": null
     },
     {
