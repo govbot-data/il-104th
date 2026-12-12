@@ -1,0 +1,10 @@
+Title: Full Text of HB3815
+Official Title: 
+Source: versions - Enrolled
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Full Text of HB3815 Illinois General Assembly ILGA.GOV HB3815 - 104th General Assembly (2025-2026) The full text of the file you requested is too large for display in this window. You may either view the PDF version linked above or click here to view the file in another window.
