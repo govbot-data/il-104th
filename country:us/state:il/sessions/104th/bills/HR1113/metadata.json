@@ -48,6 +48,16 @@
       "_processing": {
         "log_file_created": "2026-12-05T18:37:40Z"
       }
+    },
+    {
+      "description": "Added Chief Co-Sponsor Rep. William \"Will\" Davis",
+      "date": "2026-12-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T05:58:36Z"
+      }
     }
   ],
   "sponsorships": [
@@ -57,6 +67,14 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"chamber\": \"lower\", \"name\": \"Michael Crawford\"}",
+      "organization_id": null
+    },
+    {
+      "name": "William \"Will\" Davis",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"William \\\"Will\\\" Davis\"}",
       "organization_id": null
     }
   ],
@@ -94,7 +112,7 @@
     "division_id": "ocd-division/country:us/state:il"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-05T18:37:40Z",
+    "logs_latest_update": "2026-12-12T05:58:36Z",
     "text_extraction_latest_update": "2026-12-05T18:54:35.843448Z"
   }
 }

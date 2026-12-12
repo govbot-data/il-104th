@@ -890,6 +890,18 @@
       "_processing": {
         "log_file_created": "2026-12-05T18:37:47Z"
       }
+    },
+    {
+      "description": "Sent to the Governor",
+      "date": "2026-12-08",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T05:58:39Z"
+      }
     }
   ],
   "sponsorships": [
@@ -1015,6 +1027,21 @@
       "classification": ""
     },
     {
+      "note": "Enrolled",
+      "links": [
+        {
+          "url": "https://ilga.gov/documents/legislation/104/HB/PDF/10400HB0881enr.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://ilga.gov/Legislation/BillStatus/FullText?LegDocId=196325&DocName=10400HB0881enr&DocNum=881&DocTypeID=HB&LegID=156559&GAID=18&SessionID=114&SpecSess=&Session=&Print=1",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
       "note": "House Amendment 001",
       "links": [
         {
@@ -1106,7 +1133,7 @@
     "division_id": "ocd-division/country:us/state:il"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-05T18:37:47Z",
+    "logs_latest_update": "2026-12-12T05:58:39Z",
     "text_extraction_latest_update": "2026-12-05T18:44:23.151229Z"
   }
 }

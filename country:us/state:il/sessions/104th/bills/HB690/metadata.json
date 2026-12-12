@@ -722,6 +722,16 @@
       "_processing": {
         "log_file_created": "2026-12-05T18:37:48Z"
       }
+    },
+    {
+      "description": "Removed Co-Sponsor Rep. Maura Hirschauer",
+      "date": "2026-12-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T05:58:44Z"
+      }
     }
   ],
   "sponsorships": [
@@ -747,14 +757,6 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"chamber\": \"lower\", \"name\": \"Kevin John Olickal\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Maura Hirschauer",
-      "classification": "cosponsor",
-      "entity_type": "person",
-      "primary": false,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Maura Hirschauer\"}",
       "organization_id": null
     },
     {
@@ -800,6 +802,21 @@
         },
         {
           "url": "https://ilga.gov/Legislation/BillStatus/FullText?LegDocId=196134&DocName=10400HB0690eng&DocNum=690&DocTypeID=HB&LegID=156368&GAID=18&SessionID=114&SpecSess=&Session=&Print=1",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Enrolled",
+      "links": [
+        {
+          "url": "https://ilga.gov/documents/legislation/104/HB/PDF/10400HB0690enr.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://ilga.gov/Legislation/BillStatus/FullText?LegDocId=196134&DocName=10400HB0690enr&DocNum=690&DocTypeID=HB&LegID=156368&GAID=18&SessionID=114&SpecSess=&Session=&Print=1",
           "media_type": "text/html"
         }
       ],
@@ -868,7 +885,7 @@
     "division_id": "ocd-division/country:us/state:il"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-05T18:37:48Z",
+    "logs_latest_update": "2026-12-12T05:58:44Z",
     "text_extraction_latest_update": "2026-12-05T18:46:17.368449Z"
   }
 }
